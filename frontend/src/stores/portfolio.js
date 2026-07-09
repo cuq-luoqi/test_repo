@@ -15,8 +15,8 @@ export const usePortfolioStore = defineStore('portfolio', () => {
     text2: '日常工作中，我专注于 <strong>Web 前端与后端开发与AI算法的研发</strong>，喜欢探索新技术，也热衷于将复杂的问题简化为优雅的解决方案。',
     stats: [
       { number: '4+', label: '年经验' },
-      { number: '0+', label: '个项目' },
-      { number: '0+', label: '位客户' }
+      { number: '4+', label: '个项目' },
+      { number: '2+', label: '位客户' }
     ]
   })
 

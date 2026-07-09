@@ -4,12 +4,7 @@
     <div class="about" ref="sectionRef">
       <div class="about-left">
         <div class="about-image-wrapper">
-          <div class="about-image-placeholder">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" width="80" height="80" style="opacity:0.15">
-              <circle cx="12" cy="8" r="4"/>
-              <path d="M4 20c0-4 4-7 8-7s8 3 8 7"/>
-            </svg>
-          </div>
+          <img class="about-image" src="/me.jpg" alt="罗骑" />
         </div>
         <div class="frame-accent"></div>
       </div>
@@ -73,7 +68,7 @@ onMounted(() => {
   position: relative;
   aspect-ratio: 3 / 4;
   overflow: hidden;
-  border: 1px solid var(--border);
+  border: 5px solid var(--border);
 }
 
 .about-image-wrapper::before {
@@ -84,22 +79,11 @@ onMounted(() => {
   z-index: 1;
 }
 
-.about-image-placeholder {
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(160deg, var(--bg-elevated) 0%, var(--bg-surface) 50%, var(--bg) 100%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 
 .frame-accent {
   position: absolute;
-  top: -12px;
-  right: -12px;
-  width: 60%;
-  height: 60%;
-  border: 1px solid var(--accent);
+  inset: -8px;
+  border: 4px solid var(--accent);
   opacity: 0.2;
   pointer-events: none;
 }
@@ -144,7 +128,14 @@ onMounted(() => {
   letter-spacing: 0.15em;
   color: var(--text-muted);
 }
-
+.about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position:left top;
+  display: block;
+  margin:6px;
+}
 @media (max-width: 768px) {
   .about {
     grid-template-columns: 1fr;

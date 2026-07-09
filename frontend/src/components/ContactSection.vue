@@ -5,7 +5,7 @@
       <p class="section-label">Get in Touch</p>
       <h2 class="section-title">联系我</h2>
       <p class="contact-text">
-        如果你有感兴趣的合作机会、项目想法，或者只是想打个招呼，欢迎随时联系我。我通常会在 24 小时内回复。
+        如果你对我感兴趣、对我做的项目想法、有工作机会，或者只是想打个招呼，欢迎随时联系我。我通常会在 24 小时内回复。
       </p>
 
       <!-- Contact Form -->
