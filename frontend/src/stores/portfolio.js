@@ -11,39 +11,39 @@ export const usePortfolioStore = defineStore('portfolio', () => {
   })
 
   const about = ref({
-    text1: '你好，我是 <strong>罗 骑</strong>，一名热爱创造的开发者。我相信好的技术产品应该像好的设计一样——<strong>无形却有温度</strong>。',
-    text2: '日常工作中，我专注于 <strong>Web 前端与后端开发</strong>，喜欢探索新技术，也热衷于将复杂的问题简化为优雅的解决方案。工作之外，摄影与阅读是我灵感的源泉。',
+    text1: '你好，我是 <strong>罗 骑</strong>，一名热爱创造的开发者,和算法钻研者。我相信好的技术产品应该像好的设计一样——<strong>无形却有温度</strong>。',
+    text2: '日常工作中，我专注于 <strong>Web 前端与后端开发与AI算法的研发</strong>，喜欢探索新技术，也热衷于将复杂的问题简化为优雅的解决方案。',
     stats: [
-      { number: '3+', label: '年经验' },
-      { number: '20+', label: '个项目' },
-      { number: '10+', label: '位客户' }
+      { number: '4+', label: '年经验' },
+      { number: '0+', label: '个项目' },
+      { number: '0+', label: '位客户' }
     ]
   })
 
   const skills = ref([
     {
+      icon: '◎',
+      name: '自动驾驶感知算法',
+      desc: '参与目标检测与语义分割项目，围绕道路、车辆、行人、车道线等关键对象构建自动驾驶场景理解能力。',
+      tags: ['YOLO', '语义分割', '数据标注', '模型训练']
+    },
+    {
+      icon: '⌖',
+      name: '激光 SLAM 与多传感器融合',
+      desc: '参与激光 SLAM 项目，处理激光雷达、视觉相机、IMU、RTK 等多源数据，提升复杂道路场景下的定位稳定性。',
+      tags: ['LiDAR', 'SLAM', 'IMU', 'RTK', '传感器标定']
+    },
+    {
+      icon: '▣',
+      name: '垂直领域大模型研发',
+      desc: '参与机床设计领域智能体开发，构建多模态知识库并基于 Qwen 进行领域微调，支持知识检索与设计推理。',
+      tags: ['Qwen', '大模型微调', '知识库', '多模态数据']
+    },
+    {
       icon: '⌨',
-      name: '前端开发',
-      desc: '构建响应式、高性能的用户界面，注重细节与交互体验。',
-      tags: ['Vue.js', 'React', 'CSS', 'TypeScript']
-    },
-    {
-      icon: '⚙',
-      name: '后端开发',
-      desc: '设计可靠的 API 与服务架构，保障系统稳定与安全。',
-      tags: ['Node.js', 'Python', 'MySQL', 'Redis']
-    },
-    {
-      icon: '☆',
-      name: 'UI / UX 设计',
-      desc: '以用户为中心的设计思维，创造直观且美观的产品体验。',
-      tags: ['Figma', 'Sketch', '原型设计']
-    },
-    {
-      icon: '☁',
-      name: '云服务部署',
-      desc: '从开发到上线的一站式部署，确保服务高可用。',
-      tags: ['Linux', 'Nginx', 'Docker', '阿里云']
+      name: '工程应用与 Web 开发',
+      desc: '具备 Web 与工程应用开发经验，能够将算法、数据库、CAD 与工具集整合为面向真实业务流程的应用系统。',
+      tags: ['Vue.js', 'Node.js', 'C#', 'CAD', '数据库']
     }
   ])
 
